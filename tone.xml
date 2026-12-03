@@ -1,1 +1,9 @@
-mp3
+<?xml version="1.0" encoding="UTF-8"?>
+<tone>
+  <language>Urdu/Hindi</language>
+  <style>سادہ، دلچسپ، کہانی سنانے والا انداز</style>
+  <pace>درمیانی رفتار، اہم جملوں پر وقفہ</pace>
+  <sentence_length>چھوٹے جملے، ہر جملہ ایک خیال</sentence_length>
+  <opening>پہلے 3 سیکنڈ میں ایک چونکا دینے والا سوال یا حقیقت</opening>
+  <avoid>مشکل الفاظ، لمبی تمہید</avoid>
+</tone>
